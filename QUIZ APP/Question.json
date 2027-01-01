@@ -1,0 +1,105 @@
+[
+    {
+      "question": "HTML ka full form kya hai?",
+      "options": ["A. Hyper Text Markup language", "B. High text machine language", "C. Hyper Tool multi language", "D. none"],
+      "correct": "Hyper text markup language"  
+    },
+    {
+        "question":"CSS ka use kya hai?",
+        "options": ["A. styling", "B. logic", "C. Database", "D. Server"],
+        "correct": "styling"
+    },
+    {
+        "question":"Javscript kya hai?",
+        "options": ["A. Programming language", "B. Styling tool","C. Database", "D. Operatiing system"],
+        "correct": "Programming language"
+    },
+    {
+       "question": "DOM ka full form kya hai?",
+    "options": ["A. Document Object Model", "B. Data Object Model", "C. Digital Output Method", "D. None"],
+    "correct": "Document Object Model" 
+    },
+    {
+      "question": "Flexbox kisliye use hota hai?",
+       "options": ["A. Layout", "B. Database", "C. Logic", "D. Animation"],
+       "correct": "Layout"  
+    },
+    {
+    "question": "HTML me heading ke liye kaunsa tag use hota hai?",
+    "options": ["A. <h1>", "B. <p>", "C. <div>", "D. <span>"],
+    "correct": "<h1>"
+  },
+  {
+    "question": "CSS me color change kaise karte hain?",
+    "options": ["A. color", "B. background", "C. font", "D. style"],
+    "correct": "color"
+  },
+  {
+    "question": "JS me variable declare kaise karte hain?",
+    "options": ["A. let", "B. var", "C. const", "D. All"],
+    "correct": "All"
+  },
+  {
+    "question": "Button click event ka naam kya hai?",
+    "options": ["A. click", "B. hover", "C. submit", "D. load"],
+    "correct": "click"
+  },
+  {
+    "question": "JS me array kaise likhte hain?",
+    "options": ["A. []", "B. {}", "C. ()", "D. <>"],
+    "correct": "[]"
+  },
+
+  {
+    "question": "CSS me center align kaise karte hain?",
+    "options": ["A. flexbox", "B. grid", "C. margin", "D. All"],
+    "correct": "All"
+  },
+  {
+    "question": "HTML me link ke liye kaunsa tag?",
+    "options": ["A. <a>", "B. <link>", "C. <href>", "D. <url>"],
+    "correct": "<a>"
+  },
+  {
+    "question": "JS me function kaise banate hain?",
+    "options": ["A. function", "B. fun", "C. def", "D. create"],
+    "correct": "function"
+  },
+  {
+    "question": "CSS file ka extension kya hota hai?",
+    "options": ["A .css", "B .html", "C .js", "D .json"],
+    "correct": ".css"
+  },
+  {
+    "question": "HTML file ka extension kya hota hai?",
+    "options": ["A .html", "B .css", "C .js", "D .txt"],
+    "correct": ".html"
+  },
+
+  {
+    "question": "JS file ka extension kya hota hai?",
+    "options": ["A .js", "B .json", "C .txt", "D .css"],
+    "correct": ".js"
+  },
+  {
+    "question": "ID select karne ke liye kya use hota hai?",
+    "options": ["A. #", "B .", "C. *", "D. &"],
+    "correct": "#"
+  },
+  {
+    "question": "Class select karne ke liye?",
+    "options": ["A .", "B #", "C *", "D &"],
+    "correct": "."
+  },
+  {
+    "question": "JS me console print kaise karte hain?",
+    "options": ["A. console.log", "B. print", "C. echo", "D. log"],
+    "correct": "console.log"
+  },
+  {
+    "question": "HTML me image ke liye tag?",
+    "options": ["A. <img>", "B. <image>", "C. <pic>", "D. <src>"],
+    "correct": "<img>"
+  }
+
+]
