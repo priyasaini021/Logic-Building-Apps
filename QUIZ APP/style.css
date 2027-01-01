@@ -1,0 +1,18 @@
+
+div {
+  display: grid;
+  grid-template-rows: auto auto;
+  grid-auto-flow: column;
+  justify-content: start;
+  justify-items: center;
+  align-items: end;
+  column-gap: 40px;
+}
+
+
+
+#startBtn {
+  background-color: rgb(30, 160, 225);
+  
+
+}
